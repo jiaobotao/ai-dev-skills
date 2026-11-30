@@ -39,7 +39,7 @@
 ### Claude Code（本地手动安装）
 
 ```bash
-git clone https://github.com/jiaobotao/ai-dev-skills.git ~/ai-dev-skills   # 私有仓库，需你的 GitHub 账号有权限
+git clone https://github.com/jiaobotao/ai-dev-skills.git ~/ai-dev-skills
 mkdir -p ~/.claude/skills
 cp -R ~/ai-dev-skills/sdd-ai-dev-pipeline ~/.claude/skills/
 cp -R ~/ai-dev-skills/fde-flash-demo     ~/.claude/skills/
@@ -78,4 +78,4 @@ cp -R ~/ai-dev-skills/fde-flash-demo     ~/.claude/skills/
 
 ## 许可
 
-私有仓库，内部使用，未经授权请勿外传。
+本项目采用 [MIT License](LICENSE)，可自由使用、修改和分发，包括商业用途；请保留版权声明。
